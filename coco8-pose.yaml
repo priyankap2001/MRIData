@@ -1,0 +1,6 @@
+path: C:/Users/priya/PycharmProjects/MRIData/MRI
+train: images/train
+val: images/val
+
+nc: 3
+names: ['pituitary', 'meningioma' , 'glioma']
